@@ -1600,7 +1600,8 @@ a.btn.resume-download:hover { color: white; background: #173f94; }
 #interests { scroll-margin-top: 6rem; }
 .interest-links, .professional-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .7rem; }
 .interest-links > * { display: flex; align-items: center; gap: .75rem; padding: .8rem 1rem; color: var(--clr-heading); font-weight: 600; }
-.interest-links a:hover, .interest-links a:focus-visible, .professional-grid details[open] { border-color: var(--clr-cyan); }
+.interest-links a:is(:hover, :focus-visible) { color: var(--clr-heading); border-color: var(--clr-cyan); }
+.professional-grid details[open] { border-color: var(--clr-cyan); }
 .interest-links small { margin-top: .2rem; }
 .professional-section { margin-top: 3.5rem; }
 .professional-section .section-heading { margin-bottom: 2rem; }

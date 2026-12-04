@@ -140,3 +140,5 @@ if (copyEmail && navigator.clipboard) {
     resetStatus = setTimeout(() => { status.textContent = ''; }, 3500);
   });
 }
+
+document.querySelector('#profile-portrait')?.addEventListener('contextmenu', event => event.preventDefault());
