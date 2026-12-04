@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects — Iyyappan N</title>
+    <title>Projects</title>
     <meta name="description"
         content="Projects by Iyyappan N — AI Assistant, Stealth Chat P2P, OS Visualizer, Elemental Game, and E-Commerce Platform.">
     <link rel="stylesheet" href="css/style.css">
@@ -28,6 +28,7 @@
       .live-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
       .github-btn { margin-left: auto !important; }
     </style>
+<script defer src="js/portfolio.js"></script>
 </head>
 
 <body>
@@ -43,9 +44,8 @@
         <div class="container">
             <nav>
                 <div class="logo">Portfolio</div>
-                <label for="menu-checkbox" class="menu-toggle">☰</label>
-                <input type="checkbox" id="menu-checkbox">
-                <ul class="nav-links">
+                <button type="button" class="menu-toggle" aria-controls="primary-links" aria-expanded="false" aria-label="Open navigation">☰</button>
+                <ul class="nav-links" id="primary-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="skills.html">Skills</a></li>
@@ -83,7 +83,8 @@
 
             <div class="projects-grid">
 <!-- Project 1: Stealth Chat -->
-                <article class="project-card reveal">
+                <article id="stealth-chat" class="project-card reveal">
+                    <div class="project-preview"><img src="assets/previews/stealth-chat.webp" alt="" loading="lazy" width="960" height="583"></div>
                     <div class="project-top">
                         <span class="project-number">01 / 07</span>
                         <a href="https://stealthchat-secure.netlify.app/" target="_blank" rel="noopener noreferrer" class="live-btn" title="Visit">
@@ -106,7 +107,7 @@
                         <span class="tech-tag">Node.js</span>
                         <span class="tech-tag purple-tag">WebRTC</span>
                         <span class="tech-tag purple-tag">Web Crypto API</span>
-                        <a href="https://github.com/Iyyappan-15" target="_blank" class="github-btn" title="View on GitHub">
+                        <a href="https://github.com/Iyyappan-15/Stealth-Chat" target="_blank" class="github-btn" title="View on GitHub">
                             <svg fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
                             GitHub
                         </a>
@@ -114,7 +115,8 @@
                 </article>
 
                                 <!-- Project 2: Multiplayer Game -->
-                <article class="project-card reveal" style="transition-delay:0.1s">
+                <article id="elemental-game" class="project-card reveal" style="transition-delay:0.1s">
+                    <div class="project-preview"><img src="assets/previews/elemental-game.webp" alt="" loading="lazy" width="960" height="583"></div>
                     <div class="project-top">
                         <span class="project-number">02 / 07</span>
                         <a href="https://iyyappan-15.github.io/Multiplayer-Elemental-Game/" target="_blank" rel="noopener noreferrer" class="live-btn" title="Visit">
@@ -135,7 +137,7 @@
                         <span class="tech-tag">HTML5</span>
                         <span class="tech-tag">CSS3</span>
                         <span class="tech-tag">JavaScript</span>
-                        <a href="https://github.com/Iyyappan-15" target="_blank" class="github-btn" title="View on GitHub">
+                        <a href="https://github.com/Iyyappan-15/Multiplayer-Elemental-Game" target="_blank" class="github-btn" title="View on GitHub">
                             <svg fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
                             GitHub
                         </a>
@@ -143,7 +145,8 @@
                 </article>
 
                                 <!-- Project 3: naturize -->
-                <article class="project-card reveal" style="transition-delay:0.2s">
+                <article id="naturize" class="project-card reveal" style="transition-delay:0.2s">
+                    <div class="project-preview"><img src="assets/previews/naturize.webp" alt="" loading="lazy" width="960" height="583"></div>
                     <div class="project-top">
                         <span class="project-number">03 / 07</span>
                         <a href="https://naturize.iyyappan.me/" target="_blank" rel="noopener noreferrer" class="live-btn" title="Visit">
@@ -171,7 +174,8 @@
                 </article>
 
                                 <!-- Project 4: OS CPU Scheduling Visualizer -->
-                <article class="project-card reveal">
+                <article id="cpu-scheduler" class="project-card reveal">
+                    <div class="project-preview"><img src="assets/previews/cpu-scheduler.webp" alt="" loading="lazy" width="960" height="583"></div>
                     <div class="project-top">
                         <span class="project-number">04 / 07</span>
                         <a href="https://iyyappan-15.github.io/OS-Project/" target="_blank" rel="noopener noreferrer" class="live-btn" title="Visit">
@@ -193,7 +197,7 @@
                         <span class="tech-tag">HTML5</span>
                         <span class="tech-tag">CSS3</span>
                         <span class="tech-tag">JavaScript</span>
-                        <a href="https://github.com/Iyyappan-15" target="_blank" class="github-btn" title="View on GitHub">
+                        <a href="https://github.com/Iyyappan-15/OS-Project" target="_blank" class="github-btn" title="View on GitHub">
                             <svg fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
                             GitHub
                         </a>
@@ -201,7 +205,8 @@
                 </article>
 
                                 <!-- Project 5: BYC Academy -->
-                <article class="project-card reveal" style="transition-delay:0.1s">
+                <article id="byc-academy" class="project-card reveal" style="transition-delay:0.1s">
+                    <div class="project-preview"><img src="assets/previews/byc-academy.webp" alt="" loading="lazy" width="960" height="583"></div>
                     <div class="project-top">
                         <span class="project-number">05 / 07</span>
                         <a href="https://bycacademy.netlify.app/" target="_blank" rel="noopener noreferrer" class="live-btn" title="Visit">
@@ -228,7 +233,7 @@
                 </article>
 
                                 <!-- Project 6: Iyyappan AI Assistant -->
-                <article class="project-card reveal" style="transition-delay:0.2s">
+                <article id="ai-assistant" class="project-card reveal" style="transition-delay:0.2s">
                     <div class="project-top">
                         <span class="project-number">06 / 07</span>
                         <div class="project-icon" style="background:rgba(var(--rgb-cyan),0.12);"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg></div>
@@ -247,7 +252,7 @@
                         <span class="tech-tag">Streamlit</span>
                         <span class="tech-tag">LangChain</span>
                         <span class="tech-tag purple-tag">Groq LLMs</span>
-                        <a href="https://github.com/Iyyappan-15" target="_blank" class="github-btn"
+                        <a href="https://github.com/Iyyappan-15/Iyyappan_chatbot" target="_blank" class="github-btn"
                             title="View on GitHub">
                             <svg fill="currentColor" viewBox="0 0 16 16">
                                 <path
@@ -259,7 +264,7 @@
                 </article>
 
                                 <!-- Project 7: CRUD APP -->
-                <article class="project-card reveal">
+                <article id="crud-app" class="project-card reveal">
                     <div class="project-top">
                         <span class="project-number">07 / 07</span>
                         <div class="project-icon" style="background:rgba(var(--rgb-cyan),0.12);"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg></div>
@@ -312,13 +317,7 @@
         </div>
     </footer>
 
-    <script>
-        const reveals = document.querySelectorAll('.reveal');
-        const obs = new IntersectionObserver(entries => {
-            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-        }, { threshold: 0.1 });
-        reveals.forEach(r => obs.observe(r));
-    </script>
+    
 
 
     <script>
