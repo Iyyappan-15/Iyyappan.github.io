@@ -1091,7 +1091,7 @@ body.dark-theme .hero-portrait-tag {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 24px 24px 0;
+  padding: 24px 26px 0;
   position: relative;
   z-index: 1;
 }
@@ -1113,12 +1113,8 @@ body.dark-theme .hero-portrait-tag {
   font-size: 1.4rem;
 }
 
-.project-@view-transition {
-  navigation: auto;
-}
-
-body {
-  padding: 20px 24px;
+.project-body {
+  padding: 20px 26px;
   flex: 1;
   position: relative;
   z-index: 1;
@@ -1138,7 +1134,7 @@ body {
 }
 
 .project-footer {
-  padding: 16px 24px 24px;
+  padding: 16px 26px 24px;
   position: relative;
   z-index: 1;
   border-top: 1px solid var(--clr-border);
@@ -1507,11 +1503,7 @@ footer {
    RESPONSIVE
    ============================================================ */
 @media (max-width:768px) {
-  @view-transition {
-  navigation: auto;
-}
-
-body {
+  body {
     padding-top: 78px;
   }
 
@@ -1632,8 +1624,8 @@ body {
 
 /* Theme Toggle */
 .theme-toggle-btn {
-  background: rgba(var(--rgb-cyan), 0.06);
-  border: 1px solid rgba(var(--rgb-cyan), 0.16);
+  background: transparent;
+  border: none;
   cursor: pointer;
   color: var(--clr-text);
   display: flex;
@@ -2504,11 +2496,7 @@ body.dark-theme .journey-card-new {
   background: rgba(var(--rgb-cyan), 0.16);
 }
 
-.journey-card-@view-transition {
-  navigation: auto;
-}
-
-body {
+.journey-card-body {
   min-width: 0;
 }
 
